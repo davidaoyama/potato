@@ -1,4 +1,4 @@
 {
-  "name": "@potato/types",
+  "name": "@potato/lib",
   "main": "index.ts"
 }
